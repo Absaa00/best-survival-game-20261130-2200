@@ -1,0 +1,5 @@
+# Emberfall — files that are never committed.
+out/
+node_modules/
+.DS_Store
+*.log
